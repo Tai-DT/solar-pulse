@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chính sách bảo mật — Solar Pulse</title>
+  <meta name="description" content="Chính sách bảo mật của ứng dụng Solar Pulse.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --c-bg: #0a0a12;
+      --c-card: rgba(255,255,255,.04);
+      --c-border: rgba(255,255,255,.08);
+      --c-text: #e8e8f0;
+      --c-text-muted: #8888a0;
+      --c-accent: #f59e0b;
+      --c-accent2: #fb923c;
+      --c-teal: #2dd4bf;
+      --max-w: 720px;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--c-bg); color: var(--c-text);
+      line-height: 1.7;
+    }
+    .glow {
+      position: fixed; top: -40%; left: -20%;
+      width: 80vw; height: 80vw;
+      background: radial-gradient(circle, rgba(245,158,11,.06) 0%, transparent 60%);
+      pointer-events: none; z-index: 0;
+    }
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+      background: rgba(10,10,18,.7);
+      border-bottom: 1px solid var(--c-border);
+    }
+    .nav-inner {
+      max-width: 1120px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 24px;
+    }
+    .logo {
+      display: flex; align-items: center; gap: 10px;
+      font-weight: 700; font-size: 1.15rem;
+      text-decoration: none; color: var(--c-text);
+    }
+    .logo-icon {
+      width: 36px; height: 36px;
+      background: linear-gradient(135deg, var(--c-accent), var(--c-accent2));
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px;
+    }
+    .back-link {
+      color: var(--c-text-muted); text-decoration: none;
+      font-size: .9rem; font-weight: 500;
+      transition: color .2s;
+    }
+    .back-link:hover { color: var(--c-text); }
+
+    .container {
+      position: relative; z-index: 1;
+      max-width: var(--max-w); margin: 0 auto;
+      padding: 120px 24px 80px;
+    }
+    h1 {
+      font-size: 2.2rem; font-weight: 800;
+      margin-bottom: 12px;
+    }
+    .last-updated {
+      color: var(--c-text-muted); font-size: .9rem;
+      margin-bottom: 48px;
+    }
+
+    .policy-section { margin-bottom: 40px; }
+    .policy-section h2 {
+      font-size: 1.2rem; font-weight: 700;
+      margin-bottom: 12px;
+      color: var(--c-accent);
+    }
+    .policy-section p, .policy-section li {
+      color: var(--c-text-muted); font-size: .95rem;
+      margin-bottom: 12px;
+    }
+    .policy-section ul {
+      list-style: none; padding-left: 0;
+    }
+    .policy-section ul li::before {
+      content: '✦ ';
+      color: var(--c-teal);
+    }
+
+    .highlight-box {
+      background: rgba(45,212,191,.06);
+      border: 1px solid rgba(45,212,191,.15);
+      border-radius: 14px;
+      padding: 24px; margin: 32px 0;
+    }
+    .highlight-box p {
+      color: var(--c-teal) !important;
+      font-weight: 500; font-size: .95rem;
+    }
+
+    footer {
+      position: relative; z-index: 1;
+      border-top: 1px solid var(--c-border);
+      padding: 40px 24px;
+    }
+    .footer-inner {
+      max-width: 1120px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 16px;
+    }
+    .footer-inner p { color: var(--c-text-muted); font-size: .85rem; }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a {
+      color: var(--c-text-muted); text-decoration: none;
+      font-size: .85rem; transition: color .2s;
+    }
+    .footer-links a:hover { color: var(--c-text); }
+  </style>
+</head>
+<body>
+  <div class="glow"></div>
+  <nav>
+    <div class="nav-inner">
+      <a href="/solar-pulse/" class="logo">
+        <div class="logo-icon">☀️</div>
+        Solar Pulse
+      </a>
+      <a href="/solar-pulse/" class="back-link">← Trang chủ</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>Chính sách bảo mật</h1>
+    <p class="last-updated">Cập nhật lần cuối: 3 tháng 4, 2026</p>
+
+    <div class="highlight-box">
+      <p>Solar Pulse không thu thập, lưu trữ hoặc chia sẻ bất kỳ dữ liệu cá nhân nào. Tất cả thông tin được lưu trữ cục bộ trên thiết bị của bạn.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>1. Thu thập dữ liệu</h2>
+      <p>Solar Pulse <strong>không thu thập</strong> bất kỳ dữ liệu cá nhân nào từ người dùng. Cụ thể:</p>
+      <ul>
+        <li>Không yêu cầu đăng ký hoặc đăng nhập tài khoản</li>
+        <li>Không thu thập thông tin cá nhân (tên, email, số điện thoại)</li>
+        <li>Không theo dõi vị trí</li>
+        <li>Không sử dụng cookies hoặc công nghệ theo dõi</li>
+        <li>Không tích hợp SDK phân tích hoặc quảng cáo của bên thứ ba</li>
+      </ul>
+    </div>
+
+    <div class="policy-section">
+      <h2>2. Lưu trữ dữ liệu</h2>
+      <p>Tất cả dữ liệu của bạn — bao gồm thói quen, ghi nhận tâm trạng và kết quả đo nhịp tim — được lưu trữ cục bộ trên thiết bị bằng công nghệ SwiftData của Apple.</p>
+      <p>Dữ liệu này:</p>
+      <ul>
+        <li>Không bao giờ được gửi lên server hoặc cloud</li>
+        <li>Không được chia sẻ với bên thứ ba</li>
+        <li>Chỉ có thể truy cập từ ứng dụng Solar Pulse trên thiết bị của bạn</li>
+        <li>Sẽ bị xóa khi bạn gỡ cài đặt ứng dụng</li>
+      </ul>
+    </div>
+
+    <div class="policy-section">
+      <h2>3. Quyền truy cập Camera</h2>
+      <p>Solar Pulse yêu cầu quyền truy cập camera <strong>chỉ khi</strong> bạn chủ động sử dụng tính năng đo nhịp tim. Camera:</p>
+      <ul>
+        <li>Chỉ được kích hoạt khi bạn nhấn "Start Measuring"</li>
+        <li>Không hoạt động ở chế độ nền</li>
+        <li>Không chụp ảnh hoặc quay video</li>
+        <li>Chỉ đọc tín hiệu ánh sáng từ ngón tay để ước tính nhịp tim</li>
+      </ul>
+    </div>
+
+    <div class="policy-section">
+      <h2>4. Tính năng sức khỏe</h2>
+      <p>Tính năng snapshot nhịp tim và Wellness Score chỉ phục vụ mục đích wellness và theo dõi cá nhân. Chúng <strong>không phải là thiết bị y tế</strong> và không thay thế lời khuyên, chẩn đoán hoặc điều trị từ chuyên gia y tế.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>5. Quyền riêng tư của trẻ em</h2>
+      <p>Solar Pulse không nhắm mục tiêu hoặc thu thập dữ liệu từ trẻ em dưới 13 tuổi. Do ứng dụng không thu thập bất kỳ dữ liệu nào, nên không có rủi ro liên quan đến quyền riêng tư của trẻ em.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>6. Thay đổi chính sách</h2>
+      <p>Chúng tôi có thể cập nhật chính sách bảo mật này theo thời gian. Mọi thay đổi sẽ được đăng trên trang này với ngày cập nhật mới.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>7. Liên hệ</h2>
+      <p>Nếu bạn có câu hỏi về chính sách bảo mật này, vui lòng liên hệ: <a href="mailto:tai.dt.dev@gmail.com" style="color: var(--c-accent); text-decoration: none;">tai.dt.dev@gmail.com</a></p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <p>© 2026 Hieu Nguyen Van. Solar Pulse.</p>
+      <div class="footer-links">
+        <a href="/solar-pulse/">Trang chủ</a>
+        <a href="/solar-pulse/support.html">Hỗ trợ</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

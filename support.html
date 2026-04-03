@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hỗ trợ — Solar Pulse</title>
+  <meta name="description" content="Trang hỗ trợ cho ứng dụng Solar Pulse. Liên hệ khi cần giúp đỡ.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --c-bg: #0a0a12;
+      --c-surface: #12121e;
+      --c-card: rgba(255,255,255,.04);
+      --c-border: rgba(255,255,255,.08);
+      --c-text: #e8e8f0;
+      --c-text-muted: #8888a0;
+      --c-accent: #f59e0b;
+      --c-accent2: #fb923c;
+      --c-teal: #2dd4bf;
+      --radius: 20px;
+      --max-w: 720px;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--c-bg); color: var(--c-text);
+      line-height: 1.7;
+    }
+    .glow {
+      position: fixed; top: -40%; left: -20%;
+      width: 80vw; height: 80vw;
+      background: radial-gradient(circle, rgba(245,158,11,.06) 0%, transparent 60%);
+      pointer-events: none; z-index: 0;
+    }
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+      background: rgba(10,10,18,.7);
+      border-bottom: 1px solid var(--c-border);
+    }
+    .nav-inner {
+      max-width: 1120px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 24px;
+    }
+    .logo {
+      display: flex; align-items: center; gap: 10px;
+      font-weight: 700; font-size: 1.15rem;
+      text-decoration: none; color: var(--c-text);
+    }
+    .logo-icon {
+      width: 36px; height: 36px;
+      background: linear-gradient(135deg, var(--c-accent), var(--c-accent2));
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px;
+    }
+    .back-link {
+      color: var(--c-text-muted); text-decoration: none;
+      font-size: .9rem; font-weight: 500;
+      transition: color .2s;
+    }
+    .back-link:hover { color: var(--c-text); }
+
+    .container {
+      position: relative; z-index: 1;
+      max-width: var(--max-w); margin: 0 auto;
+      padding: 120px 24px 80px;
+    }
+    h1 {
+      font-size: 2.2rem; font-weight: 800;
+      margin-bottom: 12px;
+    }
+    .subtitle {
+      color: var(--c-text-muted); font-size: 1.1rem;
+      margin-bottom: 48px;
+    }
+
+    .faq-section { margin-bottom: 48px; }
+    .faq-section h2 {
+      font-size: 1.1rem; font-weight: 600;
+      color: var(--c-accent);
+      text-transform: uppercase; letter-spacing: .1em;
+      margin-bottom: 20px;
+    }
+    .faq-item {
+      background: var(--c-card);
+      border: 1px solid var(--c-border);
+      border-radius: 14px;
+      padding: 24px; margin-bottom: 12px;
+      transition: all .2s;
+    }
+    .faq-item:hover { border-color: rgba(255,255,255,.15); }
+    .faq-item h3 { font-size: 1rem; font-weight: 600; margin-bottom: 8px; }
+    .faq-item p { color: var(--c-text-muted); font-size: .92rem; }
+
+    .contact-card {
+      background: linear-gradient(135deg, rgba(245,158,11,.06), rgba(45,212,191,.06));
+      border: 1px solid rgba(245,158,11,.15);
+      border-radius: var(--radius);
+      padding: 40px; text-align: center;
+      margin-top: 48px;
+    }
+    .contact-card h2 { font-size: 1.4rem; margin-bottom: 12px; }
+    .contact-card p { color: var(--c-text-muted); margin-bottom: 24px; }
+    .contact-card a {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--c-accent); text-decoration: none;
+      font-weight: 600; font-size: 1.05rem;
+      transition: opacity .2s;
+    }
+    .contact-card a:hover { opacity: .8; }
+
+    footer {
+      position: relative; z-index: 1;
+      border-top: 1px solid var(--c-border);
+      padding: 40px 24px;
+    }
+    .footer-inner {
+      max-width: 1120px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 16px;
+    }
+    .footer-inner p { color: var(--c-text-muted); font-size: .85rem; }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a {
+      color: var(--c-text-muted); text-decoration: none;
+      font-size: .85rem; transition: color .2s;
+    }
+    .footer-links a:hover { color: var(--c-text); }
+  </style>
+</head>
+<body>
+  <div class="glow"></div>
+  <nav>
+    <div class="nav-inner">
+      <a href="/solar-pulse/" class="logo">
+        <div class="logo-icon">☀️</div>
+        Solar Pulse
+      </a>
+      <a href="/solar-pulse/" class="back-link">← Trang chủ</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>Hỗ trợ</h1>
+    <p class="subtitle">Những câu hỏi thường gặp và cách liên hệ khi cần giúp đỡ.</p>
+
+    <div class="faq-section">
+      <h2>Câu hỏi thường gặp</h2>
+
+      <div class="faq-item">
+        <h3>Solar Pulse có thu thập dữ liệu của tôi không?</h3>
+        <p>Không. Tất cả dữ liệu được lưu trữ cục bộ trên thiết bị của bạn bằng SwiftData. Không có dữ liệu nào được gửi lên server hay cloud.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Tính năng đo nhịp tim có chính xác không?</h3>
+        <p>Tính năng snapshot nhịp tim sử dụng camera iPhone để ước tính BPM phục vụ mục đích wellness và theo dõi xu hướng cá nhân. Đây không phải thiết bị y tế và không thay thế lời khuyên hay chẩn đoán từ bác sĩ.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>App có cần đăng nhập tài khoản không?</h3>
+        <p>Không. Solar Pulse không yêu cầu đăng ký hay đăng nhập. Bạn có thể sử dụng ngay sau khi cài đặt.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Làm cách nào để chuyển ngôn ngữ?</h3>
+        <p>Mở ứng dụng → nhấn biểu tượng Settings (⚙️) ở góc trên phải Dashboard → chọn ngôn ngữ bạn muốn. Ngôn ngữ sẽ được chuyển đổi tức thì.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Ritual Windows và Ritual Packs là gì?</h3>
+        <p>Ritual Windows giúp bạn phân chia thói quen theo buổi: sáng, ngày, tối hoặc linh hoạt. Ritual Packs là các bộ thói quen mẫu (Morning Reset, Focus Block, Evening Reset) giúp bạn bắt đầu nhanh.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Wellness Score được tính như thế nào?</h3>
+        <p>Wellness Score kết hợp 3 trụ cột: thói quen (40%), xu hướng nhịp tim (30%), và tâm trạng (30%) thành một điểm số từ 0-100.</p>
+      </div>
+    </div>
+
+    <div class="contact-card">
+      <h2>📧 Cần hỗ trợ thêm?</h2>
+      <p>Nếu bạn gặp vấn đề hoặc có góp ý, hãy liên hệ qua email.</p>
+      <a href="mailto:tai.dt.dev@gmail.com">tai.dt.dev@gmail.com →</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <p>© 2026 Hieu Nguyen Van. Solar Pulse.</p>
+      <div class="footer-links">
+        <a href="/solar-pulse/">Trang chủ</a>
+        <a href="/solar-pulse/privacy.html">Chính sách bảo mật</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
