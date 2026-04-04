@@ -1,0 +1,21 @@
+port: 3001
+defaults:
+  runtime: tmux
+  agent: codex
+  workspace: worktree
+  notifiers:
+    - desktop
+projects:
+  Solar Pulse:
+    name: Solar Pulse
+    sessionPrefix: sp
+    repo: owner/repo
+    path: /Users/tai/Desktop/Solar Pulse
+    defaultBranch: main
+    agentConfig:
+      permissions: default
+    agentRules: |-
+      Always run tests before pushing.
+      Use conventional commits (feat:, fix:, chore:, docs:, refactor:, test:).
+      Link issue numbers in commit messages.
+      Write clear commit messages that explain WHY, not just WHAT.
